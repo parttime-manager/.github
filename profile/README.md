@@ -4,21 +4,23 @@
 
 소규모 매장의 직원과 사장이 근무표를 공유하고, 대타 요청부터 QR 출퇴근과 급여 확인까지 두 앱에서 처리합니다.
 
-[프로젝트](#프로젝트) · [팀 구성](#팀-구성) · [전체 저장소](https://github.com/orgs/parttime-manager/repositories)
+[프로젝트 저장소](https://github.com/parttime-manager/parttime-manager) · [시작하기](https://github.com/parttime-manager/parttime-manager#시작하기) · [문서 목차](https://github.com/parttime-manager/parttime-manager/blob/main/docs/README.md) · [팀 구성](#팀-구성)
 
 ## 프로젝트
 
-| 저장소 | 소개 | 바로가기 |
+Android 앱과 백엔드, 프로젝트 문서를 [parttime-manager/parttime-manager](https://github.com/parttime-manager/parttime-manager)에서 함께 관리합니다.
+
+| 구성 | 주요 내용 | 바로가기 |
 | --- | --- | --- |
-| [Android](https://github.com/parttime-manager/android-app) | 직원 앱에서 근무와 급여를 확인하고 사장 앱에서 근무표와 대타를 관리합니다. | [시작하기](https://github.com/parttime-manager/android-app#시작하기) · [사용 방법](https://github.com/parttime-manager/android-app#사용-방법) |
-| [Backend](https://github.com/parttime-manager/backend) | 근무표, 근태, 대타 신청과 매장 정보를 두 앱에 제공하는 REST API입니다. | [시작하기](https://github.com/parttime-manager/backend#시작하기) · [API 안내](https://github.com/parttime-manager/backend#사용-방법) |
-| [프로젝트 문서](../README.md) | 요구사항과 설계, 검증 범위와 배포 절차를 정리했습니다. | [요구사항](../docs/features/01-requirements.md) · [설계](../docs/architecture/01-architecture.md) |
+| [Android 앱](https://github.com/parttime-manager/parttime-manager/tree/main/android-app) | 직원은 근무 일정과 급여를 확인하고 사장은 근무표와 대타 요청을 관리합니다. | [빌드와 실행](https://github.com/parttime-manager/parttime-manager/blob/main/android-app/README.md#시작하기) · [사용 방법](https://github.com/parttime-manager/parttime-manager/blob/main/android-app/README.md#사용-방법) |
+| [백엔드](https://github.com/parttime-manager/parttime-manager/tree/main/backend) | 근무표와 근태를 기록하고 대타 신청과 매장 정보를 관리합니다. | [서버 실행](https://github.com/parttime-manager/parttime-manager/blob/main/backend/README.md#시작하기) · [API 계약](https://github.com/parttime-manager/parttime-manager/blob/main/docs/api/README.md) |
+| [프로젝트 문서](https://github.com/parttime-manager/parttime-manager/blob/main/docs/README.md) | 요구사항과 설계, 검증 범위와 배포 절차를 정리했습니다. | [요구사항](https://github.com/parttime-manager/parttime-manager/blob/main/docs/features/01-requirements.md) · [설계](https://github.com/parttime-manager/parttime-manager/blob/main/docs/architecture/01-architecture.md) |
 
 <details>
 <summary>핵심 기능과 주요 화면</summary>
 
 <p align="center">
-  <img src="../assets/key-features.svg" width="100%" alt="PTManager 핵심 기능"/>
+  <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/key-features.svg" width="100%" alt="PTManager 핵심 기능"/>
 </p>
 
 2026-11-11 수정본을 Pixel 3a / Android 15 에뮬레이터와 로컬 데모 데이터로 촬영했습니다(대타 요청·승인은 입력·상세 화면).
@@ -27,13 +29,13 @@
 
 | 01. 오늘 근무·출근 | 02. 대타 요청 | 03. 근무·급여 통계 |
 | :---: | :---: | :---: |
-| <img src="../assets/captures/employee-home.png" width="240" alt="직원 오늘 근무·출근 화면"/> | <img src="../assets/captures/employee-swap-request.png" width="240" alt="직원 대타 요청 화면"/> | <img src="../assets/captures/employee-stats.png" width="240" alt="직원 근무·급여 통계 화면"/> |
+| <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employee-home.png" width="240" alt="직원 오늘 근무·출근 화면"/> | <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employee-swap-request.png" width="240" alt="직원 대타 요청 화면"/> | <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employee-stats.png" width="240" alt="직원 근무·급여 통계 화면"/> |
 
 ### 사장 · 출근 인증과 근무 관리
 
 | 01. 출근 QR | 02. 직원별 주간 스케줄 | 03. 대타 요청 승인 |
 | :---: | :---: | :---: |
-| <img src="../assets/captures/employer-attendance-qr.png" width="240" alt="사장 출근 QR 화면"/> | <img src="../assets/captures/employer-schedule.png" width="240" alt="사장 직원별 주간 스케줄 화면"/> | <img src="../assets/captures/employer-swap-approval.png" width="240" alt="사장 대타 요청 승인 화면"/> |
+| <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employer-attendance-qr.png" width="240" alt="사장 출근 QR 화면"/> | <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employer-schedule.png" width="240" alt="사장 직원별 주간 스케줄 화면"/> | <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/captures/employer-swap-approval.png" width="240" alt="사장 대타 요청 승인 화면"/> |
 
 </details>
 
@@ -48,10 +50,10 @@
 </p>
 
 <p align="center">
-  <img src="../assets/architecture.svg" width="100%" alt="PTManager 시스템 아키텍처"/>
+  <img src="https://raw.githubusercontent.com/parttime-manager/parttime-manager/main/assets/architecture.svg" width="100%" alt="PTManager 시스템 아키텍처"/>
 </p>
 
-두 앱은 단일 REST API와 DB를 공유하며 `android-app/`의 `employee/`·`employer/`·`common/`으로 구성합니다. 서버가 역할·매장 소속을 검사하고 FCM·S3는 로컬에서 스텁을 씁니다. 백엔드(헥사고날)와 Android(MVVM·클린)의 경계는 [아키텍처 설계](../docs/architecture/01-architecture.md#아키텍처와-경계)를 따릅니다.
+직원 앱(`employee`)과 사장 앱(`employer`)은 `common`의 소스와 하나의 REST API를 공유합니다. 서버는 사용자의 역할과 매장 소속을 확인합니다. 로컬 환경에서는 FCM과 S3 연동을 모의로 처리합니다. [아키텍처 설계](https://github.com/parttime-manager/parttime-manager/blob/main/docs/architecture/01-architecture.md#아키텍처와-경계)
 
 </details>
 
